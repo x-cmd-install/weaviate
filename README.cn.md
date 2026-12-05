@@ -14,11 +14,11 @@ x install weaviate
 
 ## 代码洞察
 
-合计: **1,316,897** 行代码（覆盖前 5 种语言、共 **6045** 个文件）。
+合计: **1,323,091** 行代码（覆盖前 5 种语言、共 **6077** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,253,813 | 208,972 | 199,531 | 5882 |
+| Go | 1,260,007 | 209,586 | 200,108 | 5914 |
 | Json | 31,330 | 0 | 0 | 31 |
 | Python | 14,040 | 1,002 | 2,126 | 54 |
 | AssemblyGAS | 7,113 | 383 | 491 | 37 |
@@ -42,42 +42,42 @@ x install weaviate
 
 ## 发布
 
-- **最新版本**: `v1.40.8` (2026-11-30)
-- **最近提交**: 2026-12-03
+- **最新版本**: `v1.41.1` (2026-12-04)
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 16,983 · **Fork**: 1,445 · **开放 issue**: 2,962 · **贡献者**: 167
+- **Star**: 16,983 · **Fork**: 1,442 · **开放 issue**: 2,963 · **贡献者**: 168
 
 ## 累计统计
 
-- **发布数**: 622 · **已合并 PR**: 8654 · **开放 PR**: 400 · **已关闭 issue**: 2439 · **开放 issue**: 523 · **提交数**: 33455
+- **发布数**: 625 · **已合并 PR**: 8665 · **开放 PR**: 401 · **已关闭 issue**: 2439 · **开放 issue**: 524 · **提交数**: 33553
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 12 | 210 | 134 | 6 | 22 | 1403 |
-| last60d | 2026-10-05 | 30 | 436 | 163 | 9 | 40 | 2745 |
-| 90d | 2026-09-05 | 46 | 773 | 210 | 15 | 67 | 4556 |
-| last180d | 2026-06-07 | 78 | 1604 | 339 | 43 | 176 | 8422 |
-| 360d | 2025-12-09 | 100 | 2807 | 381 | 81 | 223 | 12333 |
-| last720d | 2024-12-14 | 100 | 5239 | 399 | 186 | 317 | 17756 |
+| 30d | 2026-11-05 | 14 | 198 | 127 | 6 | 22 | 1502 |
+| last60d | 2026-10-06 | 32 | 426 | 160 | 9 | 41 | 2844 |
+| 90d | 2026-09-06 | 49 | 784 | 210 | 15 | 68 | 4655 |
+| last180d | 2026-06-08 | 81 | 1609 | 340 | 41 | 177 | 8521 |
+| 360d | 2025-12-10 | 100 | 2800 | 381 | 81 | 224 | 12432 |
+| last720d | 2024-12-15 | 100 | 5250 | 400 | 186 | 318 | 17854 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [weaviate-v1.41.0-darwin-all.zip](https://github.com/weaviate/weaviate/releases/download/v1.41.0/weaviate-v1.41.0-darwin-all.zip) | 164.8 MiB | `native/darwin/x64` |
-| [weaviate-v1.41.0-darwin-all.zip.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.0/weaviate-v1.41.0-darwin-all.zip.md5) | 33 B | `native/darwin/x64` |
-| [weaviate-v1.41.0-darwin-all.zip.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.0/weaviate-v1.41.0-darwin-all.zip.sha256) | 65 B | `native/darwin/x64` |
-| [weaviate-v1.41.0-linux-amd64.tar.gz](https://github.com/weaviate/weaviate/releases/download/v1.41.0/weaviate-v1.41.0-linux-amd64.tar.gz) | 81.1 MiB | `native/linux/x64` |
-| [weaviate-v1.41.0-linux-amd64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.0/weaviate-v1.41.0-linux-amd64.tar.gz.md5) | 33 B | `native/linux/x64` |
-| [weaviate-v1.41.0-linux-amd64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.0/weaviate-v1.41.0-linux-amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
-| [weaviate-v1.41.0-linux-arm64.tar.gz](https://github.com/weaviate/weaviate/releases/download/v1.41.0/weaviate-v1.41.0-linux-arm64.tar.gz) | 77.3 MiB | `native/linux/arm64` |
-| [weaviate-v1.41.0-linux-arm64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.0/weaviate-v1.41.0-linux-arm64.tar.gz.md5) | 33 B | `native/linux/arm64` |
-| [weaviate-v1.41.0-linux-arm64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.0/weaviate-v1.41.0-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
+| [weaviate-v1.41.1-darwin-all.zip](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-darwin-all.zip) | 165.0 MiB | `native/darwin/x64` |
+| [weaviate-v1.41.1-darwin-all.zip.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-darwin-all.zip.md5) | 33 B | `native/darwin/x64` |
+| [weaviate-v1.41.1-darwin-all.zip.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-darwin-all.zip.sha256) | 65 B | `native/darwin/x64` |
+| [weaviate-v1.41.1-linux-amd64.tar.gz](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-amd64.tar.gz) | 81.2 MiB | `native/linux/x64` |
+| [weaviate-v1.41.1-linux-amd64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-amd64.tar.gz.md5) | 33 B | `native/linux/x64` |
+| [weaviate-v1.41.1-linux-amd64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
+| [weaviate-v1.41.1-linux-arm64.tar.gz](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-arm64.tar.gz) | 77.3 MiB | `native/linux/arm64` |
+| [weaviate-v1.41.1-linux-arm64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-arm64.tar.gz.md5) | 33 B | `native/linux/arm64` |
+| [weaviate-v1.41.1-linux-arm64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
 
 ## 改进这些数据
 
@@ -88,4 +88,4 @@ weaviate 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T03:45:52Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:27:27Z._
