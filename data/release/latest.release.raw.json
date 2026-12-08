@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 172978140,
       "digest": "sha256:560ea16de9ae592c5713e436e3762e706547d1ad5854d079e78f97503bb1801c",
-      "download_count": 9,
+      "download_count": 14,
       "created_at": "2026-12-04T17:44:21Z",
       "updated_at": "2026-12-04T17:44:31Z",
       "browser_download_url": "https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-darwin-all.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:069b89a51fa428c05a90a7bc8c29ac54cc60755ec7fe9d174672750c5c338223",
-      "download_count": 2,
+      "download_count": 10,
       "created_at": "2026-12-04T17:44:31Z",
       "updated_at": "2026-12-04T17:44:32Z",
       "browser_download_url": "https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-darwin-all.zip.md5"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:d16e9396216883edb10ebf4f7810803edcf03e53c11f6c8ee3f3c70aae0d5827",
-      "download_count": 3,
+      "download_count": 14,
       "created_at": "2026-12-04T17:44:32Z",
       "updated_at": "2026-12-04T17:44:32Z",
       "browser_download_url": "https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-darwin-all.zip.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 85093263,
       "digest": "sha256:7886d9544c15833d3f88fb294365026bb988ef1365ba45a37c12a116d74fd26e",
-      "download_count": 971,
+      "download_count": 3636,
       "created_at": "2026-12-04T20:05:44Z",
       "updated_at": "2026-12-04T20:05:46Z",
       "browser_download_url": "https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:6ccf2f206d257990fe952c6e2e303f116dfdee349e51b97a887d35c30af0d32d",
-      "download_count": 2,
+      "download_count": 13,
       "created_at": "2026-12-04T20:05:47Z",
       "updated_at": "2026-12-04T20:05:47Z",
       "browser_download_url": "https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-amd64.tar.gz.md5"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:44828af0a8c6942fff64311c1f5734f1965e96bc5acc0aedea0c237a76344a22",
-      "download_count": 5,
+      "download_count": 15,
       "created_at": "2026-12-04T20:05:48Z",
       "updated_at": "2026-12-04T20:05:48Z",
       "browser_download_url": "https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-amd64.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 81096763,
       "digest": "sha256:017e7e09d13492719da046ed59d39312a7a56d988f41cc6b24065c949ffaa973",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-04T20:05:36Z",
       "updated_at": "2026-12-04T20:05:40Z",
       "browser_download_url": "https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:ea639597d4b6d6b98787171c5733dd10e2fd382928e79634ba89f05e265f3e05",
-      "download_count": 2,
+      "download_count": 10,
       "created_at": "2026-12-04T20:05:41Z",
       "updated_at": "2026-12-04T20:05:41Z",
       "browser_download_url": "https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-arm64.tar.gz.md5"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:fb424ba2e5804a081bb8f23ef712728f57b995c81409acb6026f4a0747eaf3ca",
-      "download_count": 3,
+      "download_count": 11,
       "created_at": "2026-12-04T20:05:42Z",
       "updated_at": "2026-12-04T20:05:42Z",
       "browser_download_url": "https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-arm64.tar.gz.sha256"
