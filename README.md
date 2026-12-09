@@ -14,12 +14,12 @@ x install weaviate
 
 ## Code insight
 
-Total: **1,327,216** lines of code across **6082** files in the top 5 languages.
+Total: **1,333,839** lines of code across **6106** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,264,046 | 210,128 | 200,422 | 5919 |
-| Json | 31,416 | 0 | 0 | 31 |
+| Go | 1,270,698 | 210,355 | 201,011 | 5943 |
+| Json | 31,384 | 0 | 0 | 31 |
 | Python | 14,040 | 1,002 | 2,126 | 54 |
 | AssemblyGAS | 7,113 | 383 | 491 | 37 |
 | Sh | 4,277 | 603 | 670 | 41 |
@@ -42,42 +42,42 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.41.1` (2026-12-04)
-- **Last commit**: 2026-12-08
+- **Latest**: `v1.41.2` (2026-12-08)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 16,988 · **Forks**: 1,444 · **Open issues**: 2,963 · **Contributors**: 168
+- **Stars**: 16,991 · **Forks**: 1,446 · **Open issues**: 2,962 · **Contributors**: 168
 
 ## Totals (cumulative)
 
-- **Releases**: 625 · **Merged PRs**: 8682 · **Open PRs**: 396 · **Closed issues**: 2439 · **Open issues**: 524 · **Commits**: 33569
+- **Releases**: 627 · **Merged PRs**: 8700 · **Open PRs**: 388 · **Closed issues**: 2438 · **Open issues**: 524 · **Commits**: 33678
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 13 | 207 | 122 | 6 | 20 | 1067 |
-| last60d | 2026-10-09 | 28 | 417 | 158 | 9 | 41 | 2669 |
-| 90d | 2026-09-09 | 46 | 761 | 203 | 14 | 61 | 4257 |
-| last180d | 2026-06-11 | 81 | 1613 | 332 | 39 | 168 | 8486 |
-| 360d | 2025-12-13 | 100 | 2799 | 375 | 81 | 223 | 12314 |
-| last720d | 2024-12-18 | 100 | 5233 | 395 | 183 | 316 | 17826 |
+| 30d | 2026-11-09 | 15 | 216 | 115 | 6 | 18 | 1168 |
+| last60d | 2026-10-10 | 29 | 435 | 152 | 9 | 41 | 2784 |
+| 90d | 2026-09-10 | 48 | 768 | 194 | 14 | 60 | 4372 |
+| last180d | 2026-06-12 | 82 | 1627 | 324 | 39 | 167 | 8601 |
+| 360d | 2025-12-14 | 100 | 2816 | 367 | 81 | 223 | 12429 |
+| last720d | 2024-12-19 | 100 | 5232 | 387 | 183 | 314 | 17878 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [weaviate-v1.41.1-darwin-all.zip](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-darwin-all.zip) | 165.0 MiB | `native/darwin/x64` |
-| [weaviate-v1.41.1-darwin-all.zip.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-darwin-all.zip.md5) | 33 B | `native/darwin/x64` |
-| [weaviate-v1.41.1-darwin-all.zip.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-darwin-all.zip.sha256) | 65 B | `native/darwin/x64` |
-| [weaviate-v1.41.1-linux-amd64.tar.gz](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-amd64.tar.gz) | 81.2 MiB | `native/linux/x64` |
-| [weaviate-v1.41.1-linux-amd64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-amd64.tar.gz.md5) | 33 B | `native/linux/x64` |
-| [weaviate-v1.41.1-linux-amd64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
-| [weaviate-v1.41.1-linux-arm64.tar.gz](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-arm64.tar.gz) | 77.3 MiB | `native/linux/arm64` |
-| [weaviate-v1.41.1-linux-arm64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-arm64.tar.gz.md5) | 33 B | `native/linux/arm64` |
-| [weaviate-v1.41.1-linux-arm64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.1/weaviate-v1.41.1-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
+| [weaviate-v1.41.2-darwin-all.zip](https://github.com/weaviate/weaviate/releases/download/v1.41.2/weaviate-v1.41.2-darwin-all.zip) | 165.0 MiB | `native/darwin/x64` |
+| [weaviate-v1.41.2-darwin-all.zip.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.2/weaviate-v1.41.2-darwin-all.zip.md5) | 33 B | `native/darwin/x64` |
+| [weaviate-v1.41.2-darwin-all.zip.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.2/weaviate-v1.41.2-darwin-all.zip.sha256) | 65 B | `native/darwin/x64` |
+| [weaviate-v1.41.2-linux-amd64.tar.gz](https://github.com/weaviate/weaviate/releases/download/v1.41.2/weaviate-v1.41.2-linux-amd64.tar.gz) | 81.2 MiB | `native/linux/x64` |
+| [weaviate-v1.41.2-linux-amd64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.2/weaviate-v1.41.2-linux-amd64.tar.gz.md5) | 33 B | `native/linux/x64` |
+| [weaviate-v1.41.2-linux-amd64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.2/weaviate-v1.41.2-linux-amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
+| [weaviate-v1.41.2-linux-arm64.tar.gz](https://github.com/weaviate/weaviate/releases/download/v1.41.2/weaviate-v1.41.2-linux-arm64.tar.gz) | 77.4 MiB | `native/linux/arm64` |
+| [weaviate-v1.41.2-linux-arm64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.2/weaviate-v1.41.2-linux-arm64.tar.gz.md5) | 33 B | `native/linux/arm64` |
+| [weaviate-v1.41.2-linux-arm64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.2/weaviate-v1.41.2-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for weaviate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:14:50Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:37:10Z._
