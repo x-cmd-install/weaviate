@@ -14,11 +14,11 @@ x install weaviate
 
 ## Code insight
 
-Total: **1,336,366** lines of code across **6107** files in the top 5 languages.
+Total: **1,338,431** lines of code across **6105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,273,224 | 210,441 | 201,155 | 5944 |
+| Go | 1,275,289 | 210,562 | 201,392 | 5942 |
 | Json | 31,384 | 0 | 0 | 31 |
 | Python | 14,040 | 1,002 | 2,126 | 54 |
 | AssemblyGAS | 7,113 | 383 | 491 | 37 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.41.3` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 16,994 · **Forks**: 1,447 · **Open issues**: 2,965 · **Contributors**: 168
+- **Stars**: 16,993 · **Forks**: 1,448 · **Open issues**: 2,966 · **Contributors**: 168
 
 ## Totals (cumulative)
 
-- **Releases**: 630 · **Merged PRs**: 8712 · **Open PRs**: 390 · **Closed issues**: 2438 · **Open issues**: 527 · **Commits**: 33741
+- **Releases**: 630 · **Merged PRs**: 8724 · **Open PRs**: 397 · **Closed issues**: 2438 · **Open issues**: 528 · **Commits**: 33779
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 18 | 217 | 115 | 6 | 19 | 1230 |
-| last60d | 2026-10-11 | 32 | 447 | 157 | 9 | 44 | 2849 |
-| 90d | 2026-09-11 | 51 | 765 | 196 | 14 | 63 | 4437 |
-| last180d | 2026-06-13 | 85 | 1638 | 328 | 38 | 170 | 8666 |
-| 360d | 2025-12-15 | 100 | 2816 | 370 | 80 | 226 | 12494 |
-| last720d | 2024-12-20 | 100 | 5226 | 389 | 182 | 317 | 17918 |
+| 30d | 2026-11-11 | 15 | 217 | 119 | 6 | 20 | 1268 |
+| last60d | 2026-10-12 | 32 | 441 | 162 | 9 | 45 | 2887 |
+| 90d | 2026-09-12 | 50 | 777 | 203 | 14 | 64 | 4475 |
+| last180d | 2026-06-14 | 85 | 1650 | 335 | 38 | 171 | 8704 |
+| 360d | 2025-12-16 | 100 | 2821 | 377 | 80 | 227 | 12532 |
+| last720d | 2024-12-21 | 100 | 5238 | 396 | 181 | 318 | 17913 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for weaviate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:33:53Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:32:18Z._
