@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,002 · **Forks**: 1,458 · **Open issues**: 2,986 · **Contributors**: 169
+- **Stars**: 17,005 · **Forks**: 1,457 · **Open issues**: 2,986 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 630 · **Merged PRs**: 8823 · **Open PRs**: 384 · **Closed issues**: 2442 · **Open issues**: 544 · **Commits**: 34084
+- **Releases**: 630 · **Merged PRs**: 8826 · **Open PRs**: 385 · **Closed issues**: 2442 · **Open issues**: 544 · **Commits**: 34084
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 10 | 251 | 88 | 4 | 34 | 873 |
-| last60d | 2026-10-22 | 29 | 498 | 156 | 11 | 56 | 2983 |
-| 90d | 2026-09-22 | 44 | 739 | 189 | 14 | 76 | 3920 |
-| last180d | 2026-06-24 | 82 | 1641 | 311 | 39 | 170 | 8526 |
-| 360d | 2025-12-26 | 100 | 2875 | 365 | 82 | 243 | 12721 |
-| last720d | 2024-12-31 | 100 | 5319 | 383 | 184 | 335 | 18212 |
+| 30d | 2026-11-22 | 10 | 254 | 88 | 4 | 34 | 873 |
+| last60d | 2026-10-23 | 26 | 496 | 157 | 11 | 56 | 2983 |
+| 90d | 2026-09-23 | 42 | 718 | 188 | 14 | 76 | 3920 |
+| last180d | 2026-06-25 | 80 | 1631 | 308 | 39 | 170 | 8526 |
+| 360d | 2025-12-27 | 100 | 2878 | 366 | 82 | 243 | 12721 |
+| last720d | 2025-01-01 | 100 | 5317 | 384 | 183 | 335 | 18208 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for weaviate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:11:54Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:39:53Z._
