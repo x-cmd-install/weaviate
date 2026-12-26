@@ -48,22 +48,22 @@ x install weaviate
 
 ## 流行度
 
-- **Star**: 17,013 · **Fork**: 1,459 · **开放 issue**: 2,988 · **贡献者**: 169
+- **Star**: 17,018 · **Fork**: 1,459 · **开放 issue**: 2,990 · **贡献者**: 169
 
 ## 累计统计
 
-- **发布数**: 630 · **已合并 PR**: 8832 · **开放 PR**: 391 · **已关闭 issue**: 2442 · **开放 issue**: 546 · **提交数**: 34157
+- **发布数**: 630 · **已合并 PR**: 8832 · **开放 PR**: 392 · **已关闭 issue**: 2442 · **开放 issue**: 548 · **提交数**: 34157
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 9 | 238 | 84 | 4 | 35 | 946 |
-| last60d | 2026-10-25 | 25 | 501 | 164 | 10 | 57 | 3056 |
-| 90d | 2026-09-25 | 42 | 702 | 193 | 13 | 77 | 3993 |
-| last180d | 2026-06-27 | 79 | 1627 | 314 | 38 | 172 | 8599 |
-| 360d | 2025-12-29 | 100 | 2879 | 372 | 82 | 244 | 12794 |
-| last720d | 2025-01-03 | 100 | 5303 | 390 | 183 | 337 | 18254 |
+| 30d | 2026-11-26 | 9 | 212 | 76 | 4 | 35 | 946 |
+| last60d | 2026-10-27 | 24 | 483 | 165 | 8 | 56 | 3056 |
+| 90d | 2026-09-27 | 41 | 701 | 192 | 13 | 79 | 3993 |
+| last180d | 2026-06-29 | 79 | 1612 | 315 | 37 | 174 | 8599 |
+| 360d | 2025-12-31 | 100 | 2874 | 373 | 82 | 246 | 12794 |
+| last720d | 2025-01-05 | 100 | 5300 | 391 | 183 | 339 | 18235 |
 
 ## Release 资产
 
@@ -79,6 +79,15 @@ x install weaviate
 | [weaviate-v1.41.3-linux-arm64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.3/weaviate-v1.41.3-linux-arm64.tar.gz.md5) | 33 B | `native/linux/arm64` |
 | [weaviate-v1.41.3-linux-arm64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.3/weaviate-v1.41.3-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/weaviate) 上共有 **12** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.41.3` | ✅ latest |
+| Nix unstable | `1.41.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 weaviate 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `weaviate` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +97,4 @@ weaviate 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:50:29Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:32:49Z._
