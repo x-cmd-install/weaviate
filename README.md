@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,018 · **Forks**: 1,459 · **Open issues**: 2,990 · **Contributors**: 169
+- **Stars**: 17,021 · **Forks**: 1,459 · **Open issues**: 2,990 · **Contributors**: 169
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 9 | 212 | 76 | 4 | 35 | 946 |
-| last60d | 2026-10-27 | 24 | 483 | 165 | 8 | 56 | 3056 |
-| 90d | 2026-09-27 | 41 | 701 | 192 | 13 | 79 | 3993 |
-| last180d | 2026-06-29 | 79 | 1612 | 315 | 37 | 174 | 8599 |
-| 360d | 2025-12-31 | 100 | 2874 | 373 | 82 | 246 | 12794 |
-| last720d | 2025-01-05 | 100 | 5300 | 391 | 183 | 339 | 18235 |
+| 30d | 2026-11-27 | 9 | 195 | 74 | 4 | 33 | 518 |
+| last60d | 2026-10-28 | 22 | 474 | 163 | 8 | 56 | 2472 |
+| 90d | 2026-09-28 | 41 | 685 | 190 | 13 | 78 | 3641 |
+| last180d | 2026-06-30 | 79 | 1605 | 315 | 35 | 174 | 8326 |
+| 360d | 2026-01-01 | 100 | 2869 | 373 | 82 | 246 | 12678 |
+| last720d | 2025-01-06 | 100 | 5289 | 391 | 183 | 339 | 18233 |
 
 ## Release assets
 
@@ -79,15 +79,6 @@ Lowest-scoring checks:
 | [weaviate-v1.41.3-linux-arm64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.3/weaviate-v1.41.3-linux-arm64.tar.gz.md5) | 33 B | `native/linux/arm64` |
 | [weaviate-v1.41.3-linux-arm64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.3/weaviate-v1.41.3-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/weaviate). **5** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.41.3` | ✅ latest |
-| Nix unstable | `1.41.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for weaviate lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `weaviate` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +88,4 @@ Install metadata for weaviate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:32:48Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:26:52Z._
