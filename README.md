@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.41.3` (2026-12-10)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-28
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 17,021 · **Forks**: 1,459 · **Open issues**: 2,990 · **Contributors**: 169
+- **Stars**: 17,023 · **Forks**: 1,463 · **Open issues**: 2,994 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 630 · **Merged PRs**: 8832 · **Open PRs**: 392 · **Closed issues**: 2442 · **Open issues**: 548 · **Commits**: 34157
+- **Releases**: 630 · **Merged PRs**: 8833 · **Open PRs**: 395 · **Closed issues**: 2442 · **Open issues**: 552 · **Commits**: 34159
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 9 | 195 | 74 | 4 | 33 | 518 |
-| last60d | 2026-10-28 | 22 | 474 | 163 | 8 | 56 | 2472 |
-| 90d | 2026-09-28 | 41 | 685 | 190 | 13 | 78 | 3641 |
-| last180d | 2026-06-30 | 79 | 1605 | 315 | 35 | 174 | 8326 |
-| 360d | 2026-01-01 | 100 | 2869 | 373 | 82 | 246 | 12678 |
-| last720d | 2025-01-06 | 100 | 5289 | 391 | 183 | 339 | 18233 |
+| 30d | 2026-11-28 | 9 | 195 | 72 | 4 | 37 | 520 |
+| last60d | 2026-10-29 | 21 | 457 | 165 | 8 | 60 | 2474 |
+| 90d | 2026-09-29 | 41 | 672 | 190 | 13 | 76 | 3643 |
+| last180d | 2026-07-01 | 78 | 1590 | 317 | 32 | 178 | 8328 |
+| 360d | 2026-01-02 | 100 | 2858 | 376 | 82 | 250 | 12680 |
+| last720d | 2025-01-07 | 100 | 5286 | 394 | 183 | 343 | 18219 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for weaviate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:26:52Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:17:36Z._
