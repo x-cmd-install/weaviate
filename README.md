@@ -14,15 +14,15 @@ x install weaviate
 
 ## Code insight
 
-Total: **1,364,064** lines of code across **6171** files in the top 5 languages.
+Total: **1,368,397** lines of code across **6182** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,300,850 | 213,603 | 203,882 | 6008 |
+| Go | 1,305,189 | 213,668 | 204,136 | 6019 |
 | Json | 31,441 | 0 | 0 | 31 |
 | Python | 14,054 | 1,006 | 2,129 | 54 |
 | AssemblyGAS | 7,113 | 383 | 491 | 37 |
-| Sh | 4,277 | 603 | 670 | 41 |
+| Sh | 4,286 | 608 | 672 | 41 |
 
 ## OpenSSF Scorecard
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,023 · **Forks**: 1,463 · **Open issues**: 2,994 · **Contributors**: 169
+- **Stars**: 17,023 · **Forks**: 1,464 · **Open issues**: 2,995 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 630 · **Merged PRs**: 8833 · **Open PRs**: 395 · **Closed issues**: 2442 · **Open issues**: 552 · **Commits**: 34159
+- **Releases**: 630 · **Merged PRs**: 8864 · **Open PRs**: 400 · **Closed issues**: 2442 · **Open issues**: 553 · **Commits**: 34227
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 9 | 195 | 72 | 4 | 37 | 520 |
-| last60d | 2026-10-29 | 21 | 457 | 165 | 8 | 60 | 2474 |
-| 90d | 2026-09-29 | 41 | 672 | 190 | 13 | 76 | 3643 |
-| last180d | 2026-07-01 | 78 | 1590 | 317 | 32 | 178 | 8328 |
-| 360d | 2026-01-02 | 100 | 2858 | 376 | 82 | 250 | 12680 |
-| last720d | 2025-01-07 | 100 | 5286 | 394 | 183 | 343 | 18219 |
+| 30d | 2026-11-29 | 9 | 226 | 82 | 4 | 38 | 587 |
+| last60d | 2026-10-30 | 21 | 465 | 170 | 8 | 56 | 2543 |
+| 90d | 2026-09-30 | 41 | 689 | 195 | 13 | 77 | 3713 |
+| last180d | 2026-07-02 | 78 | 1613 | 321 | 32 | 179 | 8398 |
+| 360d | 2026-01-03 | 100 | 2889 | 381 | 82 | 251 | 12750 |
+| last720d | 2025-01-08 | 100 | 5309 | 399 | 183 | 344 | 18275 |
 
 ## Release assets
 
@@ -79,6 +79,15 @@ Lowest-scoring checks:
 | [weaviate-v1.41.3-linux-arm64.tar.gz.md5](https://github.com/weaviate/weaviate/releases/download/v1.41.3/weaviate-v1.41.3-linux-arm64.tar.gz.md5) | 33 B | `native/linux/arm64` |
 | [weaviate-v1.41.3-linux-arm64.tar.gz.sha256](https://github.com/weaviate/weaviate/releases/download/v1.41.3/weaviate-v1.41.3-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/weaviate). **5** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.41.3` | ✅ latest |
+| Nix unstable | `1.41.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for weaviate lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `weaviate` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +97,4 @@ Install metadata for weaviate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:17:36Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:46:52Z._
